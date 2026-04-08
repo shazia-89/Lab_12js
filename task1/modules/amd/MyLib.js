@@ -51,3 +51,4 @@ define(['jquery', 'underscore'], function ($, _) {
 
     return MyLib;
 });
+// AMD module updated
