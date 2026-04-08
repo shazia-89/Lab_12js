@@ -49,3 +49,4 @@
     return MyLib;
 
 }));
+// update UMD
