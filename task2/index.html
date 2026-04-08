@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modular JavaScript and Namespacing Test</title>
+</head>
+<body>
+    <h1>Testing Modular JavaScript and Namespacing</h1>
+
+    <h2>AMD Module Test</h2>
+    <script src="modules/amd/MyLib.js"></script>
+    <script>
+        console.log(MyLib.utils.array.unique([1, 2, 3, 3]));  
+    </script>
+
+    <h2>CommonJS Module Test</h2>
+    <script src="modules/commonjs/MyLib.js"></script>
+    <script>
+        console.log(MyLib.utils.string.capitalize("hello world"));  
+    </script>
+
+    <h2>UMD Module Test</h2>
+    <script src="modules/umd/MyLib.js"></script>
+    <script>
+        console.log(MyLib.dom.element.create("div"));  
+    </script>
+
+    <h2>MyApp Library (Namespace Test)</h2>
+    <script src="namespace/core.js"></script>
+    <script src="namespace/utils.js"></script>
+    <script src="namespace/plugins.js"></script>
+
+    <h3>Array Utility Test</h3>
+    <script>
+        console.log(MyApp.utils.array.unique([1, 2, 3, 3]));  
+        console.log(MyApp.utils.array.chunk([1, 2, 3, 4], 2));  
+    </script>
+
+    <h3>String Utility Test</h3>
+    <script>
+        console.log(MyApp.utils.string.capitalize("hello world"));  
+    </script>
+
+    <h3>Plugin Test</h3>
+    <script>
+        console.log(MyApp.plugins.storage.local.set("key", "value"));  
+    </script>
+</body>
+</html>
