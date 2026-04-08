@@ -43,3 +43,4 @@ MyLib.dom.element.create = function (tag, attrs) {
 };
 
 module.exports = MyLib;
+// update CommonJS
